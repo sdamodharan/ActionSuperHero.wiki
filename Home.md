@@ -36,7 +36,7 @@ const actionsuperhero = require("actionsuperhero");
 
 actionsuperhero.setupInitializer(module);
 ```
-* Create your first action
+Create your first action
 
 ```typescript
 import {Action, Api, ChainedFunction, IAction, IActionRequestData, Input} from "actionsuperhero";
