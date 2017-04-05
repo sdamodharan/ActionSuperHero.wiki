@@ -4,7 +4,7 @@
 
 ## Setup initializer
 
-* Alter tsconfig.json to support decorators and emit node modules (unlike ES6 modules)
+Alter `tsconfig.json` to support decorators and emit node modules (unlike ES6 modules)
 ```json
 "compilerOptions": {
         "module": "none",
@@ -19,7 +19,7 @@
         "moduleResolution": "node"
     }
 ```
-* Edit config/api.js and add the following to the `paths` array 
+Edit `config/api.js` and add the following to the `paths` array 
 ```javascript
 paths: [
 ...
@@ -27,7 +27,7 @@ paths: [
 ...
 ],
 ```
-* Create a file actionsuperhero.js under the initializers directory of your actionhero project, with the following  content
+Create a file `actionsuperhero.js` under the initializers directory of your actionhero project, with the following  content
 
 ```typescript
 'use strict'
